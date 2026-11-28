@@ -1,44 +1,59 @@
 class Solution {
 public:
     int maximumSaleItems(vector<vector<int>>& items, int budget) {
+
         int n = items.size();
-        vector<int> freq(n+1,0);
-        vector<int> gain(n+1,0);
 
-        long long minprice = LLONG_MAX;
-        for(auto& item : items){
+        vector<int> freq(n + 1, 0);
+        vector<int> gain(n + 1, 0);
+
+        vector<pair<long long, long long>> special;
+
+        long long minPrice = LLONG_MAX;
+
+        // Step 1: Calculate frequency and minimum price
+        for (auto& item : items) {
             freq[item[0]]++;
-            minprice =min(minprice,(long long)item[1]);
+            minPrice = min(minPrice, (long long)item[1]);
         }
-        for(int f = 1;f<=n;f++){
-            for(int j = f;j<=n;j+=f){
-                gain[f] +=freq[j];
+
+        // Step 2: Calculate gain
+        for (int i = 1; i <= n; i++) {
+            for (int j = i; j <= n; j += i) {
+                gain[i] += freq[j];
             }
-            gain[f]--;
+            gain[i]--;
         }
-        sort(items.begin(),items.end(),
-        [](const vector<int>& a,const vector<int>& b) {
-            return a[1] < b[1];
-        });
 
-        long long remaining = budget;
+        // Step 3: Store profitable special purchases
+        for (int i = 0; i < n; i++) {
+
+            long long price = items[i][1];
+            long long count = gain[items[i][0]];
+
+            if (price < 2 * minPrice && count > 0) {
+                special.push_back({price, count});
+            }
+        }
+
+        // Step 4: Sort by price
+        sort(special.begin(), special.end());
+
         long long ans = 0;
+        long long remaining = budget;
 
-        for(auto& item :items){
-            long long price = item[1];
-            long long count =gain[item[0]];
+        // Step 5: Buy special copies
+        for (auto [price, count] : special) {
 
-            if(price>= 2* minprice)
-            break;
+            long long take = min(count, remaining / price);
 
-            long long take = min(count,remaining/price);
-
-            ans += 2* take;
+            ans += 2 * take;
             remaining -= take * price;
-           
         }
-         ans += remaining/minprice;
-            return (int)ans;
-        
+
+        // Step 6: Buy ordinary copies
+        ans += remaining / minPrice;
+
+        return (int)ans;
     }
 };
