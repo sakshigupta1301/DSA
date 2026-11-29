@@ -64,6 +64,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/sakshigupta1301/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/sakshigupta1301/DSA/tree/master/0130-surrounded-regions) |
 | [1971-find-if-path-exists-in-graph](https://github.com/sakshigupta1301/DSA/tree/master/1971-find-if-path-exists-in-graph) |
+| [2076-process-restricted-friend-requests](https://github.com/sakshigupta1301/DSA/tree/master/2076-process-restricted-friend-requests) |
 ## Two Pointers
 |  |
 | ------- |
@@ -99,6 +100,7 @@
 |  |
 | ------- |
 | [1971-find-if-path-exists-in-graph](https://github.com/sakshigupta1301/DSA/tree/master/1971-find-if-path-exists-in-graph) |
+| [2076-process-restricted-friend-requests](https://github.com/sakshigupta1301/DSA/tree/master/2076-process-restricted-friend-requests) |
 ## Matrix
 |  |
 | ------- |
