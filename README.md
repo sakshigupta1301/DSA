@@ -6,6 +6,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/sakshigupta1301/DSA/tree/master/0002-add-two-numbers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sakshigupta1301/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [1201-ugly-number-iii](https://github.com/sakshigupta1301/DSA/tree/master/1201-ugly-number-iii) |
 | [1837-sum-of-digits-in-base-k](https://github.com/sakshigupta1301/DSA/tree/master/1837-sum-of-digits-in-base-k) |
 | [3360-stone-removal-game](https://github.com/sakshigupta1301/DSA/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sakshigupta1301/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -118,11 +119,13 @@
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/sakshigupta1301/DSA/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sakshigupta1301/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Binary Search
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/sakshigupta1301/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [1201-ugly-number-iii](https://github.com/sakshigupta1301/DSA/tree/master/1201-ugly-number-iii) |
 ## Simulation
 |  |
 | ------- |
@@ -144,4 +147,24 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/sakshigupta1301/DSA/tree/master/0002-add-two-numbers) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/sakshigupta1301/DSA/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/sakshigupta1301/DSA/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/sakshigupta1301/DSA/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/sakshigupta1301/DSA/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/sakshigupta1301/DSA/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
