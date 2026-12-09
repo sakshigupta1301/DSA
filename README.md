@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/sakshigupta1301/DSA/tree/master/0002-add-two-numbers) |
+| [0292-nim-game](https://github.com/sakshigupta1301/DSA/tree/master/0292-nim-game) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sakshigupta1301/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1201-ugly-number-iii](https://github.com/sakshigupta1301/DSA/tree/master/1201-ugly-number-iii) |
 | [1837-sum-of-digits-in-base-k](https://github.com/sakshigupta1301/DSA/tree/master/1837-sum-of-digits-in-base-k) |
@@ -172,4 +173,24 @@
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/sakshigupta1301/DSA/tree/master/2256-minimum-average-difference) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/sakshigupta1301/DSA/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/sakshigupta1301/DSA/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/sakshigupta1301/DSA/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/sakshigupta1301/DSA/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/sakshigupta1301/DSA/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
