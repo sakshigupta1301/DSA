@@ -11,6 +11,7 @@
 | [1837-sum-of-digits-in-base-k](https://github.com/sakshigupta1301/DSA/tree/master/1837-sum-of-digits-in-base-k) |
 | [3360-stone-removal-game](https://github.com/sakshigupta1301/DSA/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sakshigupta1301/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sakshigupta1301/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Array
 |  |
 | ------- |
@@ -26,6 +27,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/sakshigupta1301/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/sakshigupta1301/DSA/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3693-climbing-stairs-ii](https://github.com/sakshigupta1301/DSA/tree/master/3693-climbing-stairs-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sakshigupta1301/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/sakshigupta1301/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/sakshigupta1301/DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Dynamic Programming
@@ -81,6 +83,7 @@
 | ------- |
 | [0075-sort-colors](https://github.com/sakshigupta1301/DSA/tree/master/0075-sort-colors) |
 | [0349-intersection-of-two-arrays](https://github.com/sakshigupta1301/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sakshigupta1301/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/sakshigupta1301/DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Quicksort
 |  |
@@ -138,6 +141,7 @@
 ## Greedy
 |  |
 | ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sakshigupta1301/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/sakshigupta1301/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/sakshigupta1301/DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
