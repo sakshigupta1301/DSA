@@ -118,6 +118,7 @@
 ## String
 |  |
 | ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/sakshigupta1301/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sakshigupta1301/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Enumeration
 |  |
