@@ -15,6 +15,7 @@
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sakshigupta1301/DSA/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/sakshigupta1301/DSA/tree/master/0075-sort-colors) |
 | [0128-longest-consecutive-sequence](https://github.com/sakshigupta1301/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/sakshigupta1301/DSA/tree/master/0130-surrounded-regions) |
@@ -76,11 +77,13 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sakshigupta1301/DSA/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/sakshigupta1301/DSA/tree/master/0075-sort-colors) |
 | [0349-intersection-of-two-arrays](https://github.com/sakshigupta1301/DSA/tree/master/0349-intersection-of-two-arrays) |
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sakshigupta1301/DSA/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/sakshigupta1301/DSA/tree/master/0075-sort-colors) |
 | [0349-intersection-of-two-arrays](https://github.com/sakshigupta1301/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sakshigupta1301/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
