@@ -27,6 +27,7 @@
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/sakshigupta1301/DSA/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sakshigupta1301/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/sakshigupta1301/DSA/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sakshigupta1301/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3693-climbing-stairs-ii](https://github.com/sakshigupta1301/DSA/tree/master/3693-climbing-stairs-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sakshigupta1301/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sakshigupta1301/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -35,6 +36,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sakshigupta1301/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3693-climbing-stairs-ii](https://github.com/sakshigupta1301/DSA/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sakshigupta1301/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/sakshigupta1301/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -186,6 +188,7 @@
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/sakshigupta1301/DSA/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sakshigupta1301/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Brainteaser
 |  |
 | ------- |
@@ -206,4 +209,8 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/sakshigupta1301/DSA/tree/master/0292-nim-game) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sakshigupta1301/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
