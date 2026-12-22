@@ -75,6 +75,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/sakshigupta1301/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0349-intersection-of-two-arrays](https://github.com/sakshigupta1301/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/sakshigupta1301/DSA/tree/master/2295-replace-elements-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sakshigupta1301/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Union-Find
 |  |
 | ------- |
@@ -94,6 +95,7 @@
 | [0015-3sum](https://github.com/sakshigupta1301/DSA/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/sakshigupta1301/DSA/tree/master/0075-sort-colors) |
 | [0349-intersection-of-two-arrays](https://github.com/sakshigupta1301/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sakshigupta1301/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sakshigupta1301/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/sakshigupta1301/DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Quicksort
@@ -132,6 +134,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/sakshigupta1301/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sakshigupta1301/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sakshigupta1301/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sakshigupta1301/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Enumeration
 |  |
 | ------- |
@@ -154,6 +157,7 @@
 ## Greedy
 |  |
 | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sakshigupta1301/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sakshigupta1301/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/sakshigupta1301/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/sakshigupta1301/DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -218,4 +222,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sakshigupta1301/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sakshigupta1301/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
