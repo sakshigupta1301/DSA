@@ -32,6 +32,7 @@
 | [3693-climbing-stairs-ii](https://github.com/sakshigupta1301/DSA/tree/master/3693-climbing-stairs-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sakshigupta1301/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sakshigupta1301/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/sakshigupta1301/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/sakshigupta1301/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/sakshigupta1301/DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Dynamic Programming
@@ -76,6 +77,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/sakshigupta1301/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/sakshigupta1301/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sakshigupta1301/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/sakshigupta1301/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Union-Find
 |  |
 | ------- |
@@ -97,6 +99,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/sakshigupta1301/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sakshigupta1301/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sakshigupta1301/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/sakshigupta1301/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/sakshigupta1301/DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Quicksort
 |  |
@@ -154,6 +157,7 @@
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/sakshigupta1301/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/sakshigupta1301/DSA/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/sakshigupta1301/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
