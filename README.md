@@ -155,6 +155,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/sakshigupta1301/DSA/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/sakshigupta1301/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [1201-ugly-number-iii](https://github.com/sakshigupta1301/DSA/tree/master/1201-ugly-number-iii) |
 ## Simulation
@@ -249,4 +250,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sakshigupta1301/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sakshigupta1301/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
